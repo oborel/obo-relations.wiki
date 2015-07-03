@@ -56,7 +56,7 @@ The current home of these relations is in:
 
 This is imported by the main RO
 
-See [ROCore](ROCore.md) for more details.
+See [ROCore](ROCore) for more details.
 
 ## RO and BFO Classes ##
 
@@ -68,4 +68,4 @@ The above relations import ontology imports a set of BFO classes that are a subs
 
 ## Temporal interpretations ##
 
-See [ROAndTime](ROAndTime.md)
+See [ROAndTime](ROAndTime)

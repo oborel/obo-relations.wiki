@@ -44,4 +44,4 @@ Other URI schemes are possible using the idspace tag
 
 # See also #
 
-  * [Identifiers](Identifiers.md)
+  * [Identifiers](Identifiers)

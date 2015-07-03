@@ -34,10 +34,10 @@ Using 'part of' and 'has part' and all their descendant relations:
 
 
 
-Getting the right module requires an understanding of the modularization algorithm which is non-trivial - particularly where this interacts with [ShortcutRelations](ShortcutRelations.md) - in future we will provide a more intuitive high-level modularization capability.
+Getting the right module requires an understanding of the modularization algorithm which is non-trivial - particularly where this interacts with [ShortcutRelations](ShortcutRelations) - in future we will provide a more intuitive high-level modularization capability.
 
 ## Manual Module Extraction ##
 
 Another method is to manually take the properties and/or related axioms one requires and copy them into the working ontology. This technique is not ideal, but the operation is relatively infrequent since most ontologies do not use large numbers of relations. This is the method that has been used in practice for GO, the drosophila anatomy, Uberon, etc.
 
-See [OBOFormatUsersGuide](OBOFormatUsersGuide.md) for details
+See [OBOFormatUsersGuide](OBOFormatUsersGuide) for details

@@ -19,4 +19,4 @@ This includes
 
 # Relationship to BFO #
 
-Many of these relations correspond to relations in BFO2. Please see [ROAndBFO](ROAndBFO.md) for an explanation.
+Many of these relations correspond to relations in BFO2. Please see [ROAndBFO](ROAndBFO) for an explanation.

@@ -30,7 +30,7 @@ inverse_of: has_part ! has part
   * merging the import closure is necessary if you want a mixture of RO and BFO (may be automatic in future versions)
   * relation labels or OBO-style IDs can be used with each "-p" arg
   * The axiom closure is retrieved automatically - e..g you get property chains or superproperties of the specified set. In future you may be able to control this in a fine-grained manner.
-  * OBO relation shorthands are created by default. See [OBOFormatUsersGuide](OBOFormatUsersGuide.md) and [Identifiers](Identifiers.md) for more details. Use --no-shorthand if you do not want this
+  * OBO relation shorthands are created by default. See [OBOFormatUsersGuide](OBOFormatUsersGuide) and [Identifiers](Identifiers) for more details. Use --no-shorthand if you do not want this
 
 ## Use in OWL ##
 

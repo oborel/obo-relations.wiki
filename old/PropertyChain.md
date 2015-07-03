@@ -19,4 +19,4 @@ THEN
 
 Note the converse is not implied.
 
-RO makes frequent use of property chains. See [ROGuide](ROGuide.md) for more details
+RO makes frequent use of property chains. See [ROGuide](ROGuide) for more details

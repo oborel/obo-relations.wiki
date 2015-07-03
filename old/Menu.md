@@ -1,16 +1,16 @@
   * Intro
-    * [Identifiers](Identifiers.md)
-    * [OBOFormatUsersGuide](OBOFormatUsersGuide.md)
-    * [ShortcutRelations](ShortcutRelations.md)
+    * [Identifiers](Identifiers)
+    * [OBOFormatUsersGuide](OBOFormatUsersGuide)
+    * [ShortcutRelations](ShortcutRelations)
   * Contributing
-    * [EditingRO](EditingRO.md)
+    * [EditingRO](EditingRO)
   * Sub-ontologies and modules
-    * [ROModules](ROModules.md)
-    * [ROCore](ROCore.md)
-    * [RODevelopmentalBiology](RODevelopmentalBiology.md)
-    * [RONeuro](RONeuro.md)
-    * [SioRoBridge](SioRoBridge.md)
+    * [ROModules](ROModules)
+    * [ROCore](ROCore)
+    * [RODevelopmentalBiology](RODevelopmentalBiology)
+    * [RONeuro](RONeuro)
+    * [SioRoBridge](SioRoBridge)
   * Semantics
-    * [DifferencesWithOldRO](DifferencesWithOldRO.md)
-    * [ROAndBFO](ROAndBFO.md)
-    * [ROAndTime](ROAndTime.md)
+    * [DifferencesWithOldRO](DifferencesWithOldRO)
+    * [ROAndBFO](ROAndBFO)
+    * [ROAndTime](ROAndTime)

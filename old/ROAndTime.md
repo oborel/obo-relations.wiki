@@ -6,7 +6,7 @@ For a detailed treatment, see the [original RO paper](http://genomebiology.com/2
 
 We are currently working on a more formal treatment. One possible approach is to use 'temporalized relations', but this suffers from problems, and the RO is unlikely to adopt these in the near future. See [this critique of BFO2](https://github.com/cmungall/trel-crit/raw/master/trc.pdf) for more details.
 
-A more promising approach is either a separate interpretation or [TemporallyQualifiedContinuants](TemporallyQualifiedContinuants.md), but work on this proposal has not yet been completed.
+A more promising approach is either a separate interpretation or [TemporallyQualifiedContinuants](TemporallyQualifiedContinuants), but work on this proposal has not yet been completed.
 
 # Rough Sketch of Approach #
 
@@ -108,5 +108,5 @@ This is equivalent to saying "there are no times at which there is anything that
 
 # See Also #
 
-  * [ROAndBFO](ROAndBFO.md)
+  * [ROAndBFO](ROAndBFO)
   * [Temporal Interpretations in Anatomy Ontologies](https://github.com/obophenotype/uberon/wiki/Temporal-interpretation-of-relations-Design-Pattern)

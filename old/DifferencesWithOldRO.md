@@ -14,7 +14,7 @@ OBO\_REL used identifiers of the form "OBO\_REL:part\_of", which were translated
 
 RO follows the obofoundry ID policy and uses numeric identifiers with corresponding IRIs of the form http://purl.obolibrary.org/obo/RO_nnnnnnn
 
-See [Identifiers](Identifiers.md) for more details
+See [Identifiers](Identifiers) for more details
 
 ## Ceding of relations to BFO ##
 
@@ -26,7 +26,7 @@ Examples:
 
 These relations are part of the proposed BFO1.2. ontology
 
-_UPDATE_: See [ROAndBFO](ROAndBFO.md) for latest here
+_UPDATE_: See [ROAndBFO](ROAndBFO) for latest here
 
 ## Elimination of class-level relationships ##
 
@@ -34,7 +34,7 @@ The original OBO\_REL followed the Genome Biology paper in defining relations as
 
 RO makes a clean break with OBO\_REL, and abandons class level relations.
 
-For a discussion of how RO aligns with OBO\_REL in terms of temporal quantification, see [ROAndTime](ROAndTime.md).
+For a discussion of how RO aligns with OBO\_REL in terms of temporal quantification, see [ROAndTime](ROAndTime).
 
 An exception is made for a small number of "macro" relations such as [RO\_0002161](http://purl.obolibrary.org/obo/RO_0002161) (never in taxon), which is modeled as an annotation property and expanded to a more complex OWL statement using an OWL macro expansion engine. See the OWL macros section of the obo format spec for more details
 

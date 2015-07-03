@@ -14,4 +14,4 @@ The set may not be complete - requests for additions welcome on the RO tracker.
 
 The main difference between SIO relations and RO is that RO uses BFO as an upper level ontology. However, RO generally uses a fairly high level largely uncontroversial subset of BFO. The axioms linking to BFO are in a separate imported ontology that could be swapped out if need be.
 
-See [ROAndBFO](ROAndBFO.md) for more details
+See [ROAndBFO](ROAndBFO) for more details

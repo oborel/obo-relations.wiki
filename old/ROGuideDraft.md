@@ -52,17 +52,17 @@ will be dictated by the application and the domain. However, when
 looking at the entire ontology understanding OWL2 will definitely
 help. At a minimum, it helps to know:
 
-  * How to read [ManchesterSyntax](ManchesterSyntax.md)
-  * The difference between an [ObjectProperty](ObjectProperty.md) and an [AnnotationProperty](AnnotationProperty.md)
+  * How to read [ManchesterSyntax](ManchesterSyntax)
+  * The difference between an [ObjectProperty](ObjectProperty) and an [AnnotationProperty](AnnotationProperty)
   * The meaning of Object Property Characteristics, such as 'Transitive'
   * The meaning of Object Property Axiom types, such as SubPropertyOf
-  * What a [PropertyChain](PropertyChain.md) is
+  * What a [PropertyChain](PropertyChain) is
   * What it means to import an ontology
 
 It also helps to know some of the practices of the OBO Community. For example:
 
   * [naming conventions](http://www.biomedcentral.com/1471-2105/10/125)
-  * [ID policy and URI structure](http://www.obofoundry.org/id-policy.shtml) (also: [Identifiers](Identifiers.md)).
+  * [ID policy and URI structure](http://www.obofoundry.org/id-policy.shtml) (also: [Identifiers](Identifiers)).
   * Use of the IAO metadata vocabulary
 
 Finally, for browsing in Protege, we recommend a tutorial such as the
@@ -255,7 +255,7 @@ We can now define property chains using this 'fake' property, e.g.
   SubPropertyChain: 'partner in' o isProc o inv('partner in')
 ```
 
-See also: [InteractionRelations](InteractionRelations.md)
+See also: [InteractionRelations](InteractionRelations)
 
 ### Shortcut Relations ###
 
@@ -345,7 +345,7 @@ RO-core. It has its own URI:
 
   * http://purl.obolibrary.org/obo/ro/core.owl
 
-And is documented separately [ROCore](ROCore.md).
+And is documented separately [ROCore](ROCore).
 
 It can be consumed independently of RO.
 
@@ -354,9 +354,9 @@ is ongoing discussion on representation of the temporal aspects of BFO.
 
 For more information see:
 
-  * [ROCore](ROCore.md)
-  * [ROAndBFO](ROAndBFO.md)
-  * [ROAndTime](ROAndTime.md)
+  * [ROCore](ROCore)
+  * [ROAndBFO](ROAndBFO)
+  * [ROAndTime](ROAndTime)
 
 ### Domain Specific Modules ###
 
@@ -398,10 +398,10 @@ use of OORT to build releases - subset files are generated as part of
 the release process.
 
 Currently we only have a single subset, ro-eco, but we will add more
-later, e.g. for [RONeuro](RONeuro.md). One possibility is to have an editor in
+later, e.g. for [RONeuro](RONeuro). One possibility is to have an editor in
 charge of the content of each module (or at least representing a
 community of stakeholders).
 
 See also:
 
-  * [ROModules](ROModules.md)
+  * [ROModules](ROModules)
