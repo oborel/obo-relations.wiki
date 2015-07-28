@@ -46,6 +46,7 @@ The source version of RO is in OWL, and a subset of this is translated to genera
 
 ## Elimination of builtins ##
 
-OBO\_REL followed the Genome Biology paper in declaring relations "instance\_of" and "is\_a". These have been eliminated in RO, because they are redundant with existing OWL predicates (class assertion and subclass, respectively).
+`OBO_REL` followed the Genome Biology paper in declaring relations "instance\_of" and "is\_a". These have been eliminated in RO, because they are redundant with existing OWL predicates ([class assertion](http://www.w3.org/TR/owl2-primer/#Classes_and_Instances) and [subClassOf](http://www.w3.org/TR/owl2-primer/#Class_Hierarchies), respectively). All relations in RO now correspond to OWL *properties*.
 
-Note that the differences between these relations as defined in the Genome Biology paper and the OWL predicates is a difficult and partly controversial issue. For the purposes of RO and the majority of RO users, the OWL predicates suffice, and there is no use case for additional relations
+There has been some discussion of bringing back these builtins in a special-purpose edition of the .obo file, see [this ticket](https://github.com/oborel/obo-relations/issues/68) for more details.
+
