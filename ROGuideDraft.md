@@ -176,7 +176,7 @@ via the local reflexivity of the 2nd argument.
 
 In many formal treatments of relations, the Reflexivity characteristic
 is frequently used. For example, in mereology, 'part of' is frequently
-characterized as transitive. This can seem confusing when compared
+characterized as reflexive. This can seem confusing when compared
 with everyday usage (no one typically considers an object to be part
 of itself). However, it is convenient from the point of view of
 mathematical formulation. A 'proper R' sub-relation is often
