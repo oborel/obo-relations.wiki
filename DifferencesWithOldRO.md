@@ -24,9 +24,9 @@ Examples:
 
 **http://purl.obolibrary.org/obo/BFO_0000050 is part of (replaces OBO\_REL:part\_of)**
 
-These relations are part of the proposed BFO1.2. ontology
+These relations were intended to be part of BFO1.2 -- however, this version of BFO was never formally released, and BFO2 instead used temporalized relations. Relations such as [BFO:0000050](http://purl.obolibrary.org/obo/BFO_0000050) are now managed within RO, rather than BFO, despite the ID.
 
-_UPDATE_: See [ROAndBFO](ROAndBFO) for latest here
+See [ROAndBFO](ROAndBFO) for more information.
 
 ## Elimination of class-level relationships ##
 
