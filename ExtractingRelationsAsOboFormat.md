@@ -1,6 +1,6 @@
 # Introduction #
 
-RO contains relations for many different domains. It's rare the entire ontology is required. This page describes how to extract the relations you need.
+RO contains relations for many different domains. It's rare the entire ontology is required. We provide some ready-made modules (see [ROModules]), but these cannot anticipate all use cases. This page describes how to extract the relations you need.
 
 The focus here is on extracting obo format relation stanzas that can be pasted into an ono file, but the same techniques can be used in OWL
 
