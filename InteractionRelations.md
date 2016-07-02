@@ -50,7 +50,7 @@ Property chain:
 'subject participant in' o isP o inverse('target participant in') SubPropertyOf P-to
 ```
 
-**Comment from Ramona:** I think this only works if the subject and target are different types of entities. In PCO, we need to define classes that have at least two enities of the same type that participate in the same interaction process. Perhaps we could use a similar pattern:
+**Comment from Ramona:** I don't know if this works if the subject and target are the same type of entities. In PCO, we need to define classes that have at least two enities of the same type that participate in the same interaction process. The instance model works well for PCO, but it would be nice to have a way to specify classes.
 
 
 
