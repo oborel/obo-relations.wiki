@@ -36,7 +36,7 @@ Unfortunately, OWL is not expressive enough to properly interconvert between the
 
 To relationalize a process class P:
 
-  1. Create a process "isP"
+  1. Create a process (I think this should be property, not process) "isP"
   1. Manually place isP in the http://purl.obolibrary.org/obo/RO_0002464 'helper' hierarchy. Place as deep as possible
   1. Create an object property "P to" (e.g. interacts in protein-protein interaction with)
   1. Manually place P-to in the object property hierarchy
