@@ -259,7 +259,7 @@ See also: [InteractionRelations](InteractionRelations)
 
 ### Shortcut Relations ###
 
-See: https://code.google.com/p/obo-relations/wiki/ShortcutRelations
+See: [ShortcutRelations](ShortcutRelations)
 
 ## Annotation Assertions in RO ##
 

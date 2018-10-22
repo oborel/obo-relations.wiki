@@ -106,7 +106,7 @@ Composition rules for the cross-product follow naturally from the individual com
 
 We can also derive:
 
- * `regulates o part_of → regulates` (DEPRECATED(
+ * `regulates o part_of → regulates` (DEPRECATED)
  * `ends_with o regulates → regulates` 
 
 The first follows from our rules above:  processual part of is <P,*,*> (if p is part of q it is playing some causal role in it). So we have <*,R,0> o <P,*,*> →  <*,R,0>.
