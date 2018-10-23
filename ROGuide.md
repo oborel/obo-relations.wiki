@@ -125,9 +125,7 @@ From the above, we can infer:
 
 (1) follows from SubPropertyOf, and (2) follows from (1) and the transitivity axiom.
 
-In RO, every usage of this ODP should have an 'is direct form of'
-(http://purl.obolibrary.org/obo/RO_0002575) annotation; e.g. 'directly
-develops from' is-direct-form-of 'indirectly develops from'.
+In RO, every usage of this ODP should have an [is direct form of](http://purl.obolibrary.org/obo/RO_0002575) annotation; e.g. [directly develops from](http://purl.obolibrary.org/obo/RO_0002207) is-direct-form-of 'indirectly develops from'.
 
 Note that we do not always create an indirect relation as sibling to
 the direct form. This is in part because inference of the indirect
@@ -301,10 +299,11 @@ The IAO def of this is:
 
 We may decide to use ORCIDs in future.
 
-TOOD: link to tracker
+NOTE: we have recently switched to using the created_by tag as this is
+supported directly in Protege. We need to go back and standardize use
+of some of these properties.
 
 ### Curation Status ###
-
 
 ## Organization of Relations into Domain Modules ##
 
