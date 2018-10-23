@@ -1,12 +1,5 @@
 # Intro #
 
-Note:
-
-This is a draft guide. It pertains to a version of the ontology that
-has yet to be released. The current latest release is 2015-02-11. The
-next release is expected in March. For now, consult the editors
-version.
-
 The Relation Ontology (RO) includes over 400 relations covering a
 variety of domains in the biological, biomedical and environmental
 sciences, making use of a wide variety of axiom types. This guide is
