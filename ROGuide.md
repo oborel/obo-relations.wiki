@@ -26,17 +26,19 @@ to reuse relations. Here some additional guidance may prove useful.
 
 In order to fully comprehend RO it is necessary to inspect it using a
 tool that supports the entirety of the OWL2 language. In practice this
-means Protege (4 or 5), a desktop application.
+means Protege 5, a desktop application.
 
-The best web-based way to browse RO is through OntoBee. However, RO
-sometimes uses constructs not supported by OntoBee, and sometimes
-OntoBee fails to display the full hierarchy. However, OntoBee provides
-one advantage over Protege: each relation can be browsed in the
-context of its usage.
+The best web-based way to browse RO is through OntoBee or
+OLS. However, RO sometimes uses constructs not supported by OntoBee or
+OLS, and sometimes OntoBee fails to display the full
+hierarchy. However, OntoBee provides one advantage over Protege: each
+relation can be browsed in the context of its usage.
 
 We recommend use of Protege, sometimes complemented by OntoBee. For
 Protege, like all OBO ontologies, the ontology should be accessed via
-its purl, i.e. http://purl.obolibrary.org/obo/ro.owl
+its purl, i.e. http://purl.obolibrary.org/obo/ro.owl (or if you want
+to see the bleeding edge version you can check out this repo and use
+ro-edit.owl)
 
 In order to best understand RO, it helps tremendously to be familiar
 with OWL2. This advice does not necessarily hold for looking at RO
@@ -69,10 +71,10 @@ If at this stage you are undaunted, read on!
 
 ## Logical Design Patterns ##
 
-RO makes use of a number of logical ontology design patterns (ODPs)
-(TODO: link to ODP docs). These crop up repeatedly, so it can help to
-be aware of these. Note that each usage of an ODP should be documented
-directly in the ontology as well as here.
+RO makes use of a number of logical ontology design patterns
+(ODPs). These crop up repeatedly, so it can help to be aware of
+these. Note that each usage of an ODP should be documented directly in
+the ontology as well as here.
 
 ### Direct and Indirect forms of relations ###
 
@@ -96,7 +98,7 @@ confusing to users coming from an Object-Oriented Programming
 perspective. The intuition is that characteristics of the parent
 should be inherited as characteristics of the child. In fact this is
 not the case: the direct form of a transitive relation is both a
-subproperty of the transitive form, and itself intransitive.
+subproperty of the transitive form, and itself non-transitive.
 
 This can be seen with a specific example, e.g.
 
@@ -144,9 +146,8 @@ The pattern here is
     * <R>
 ```
 
-WHen this ODP is used, the property chain axiom should be tagged with
-an 'is a defining property chain axiom where second argument is
-reflexive' axiom.
+When this ODP is used, the property chain axiom should be tagged with
+an [is a defining property chain axiom where second argument is reflexive](http://purl.obolibrary.org/obo/RO_0002582) axiom.
 
 In this case, the parent relation is a grouping relation for query purposes. Consider:
 
