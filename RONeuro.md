@@ -1,4 +1,4 @@
-The neuro subset of RO can be found at http://purl.obolibrary.org/obo/ro/subsets/r-neuron.owl
+The neuro subset of RO can be found at http://purl.obolibrary.org/obo/ro/subsets/ro-neuro.owl
 
 For details, see:
 
