@@ -48,6 +48,10 @@ In previous versions of RO we made use of other unofficial non-temporalized rela
   * participates in [BFO\_0000056](http://purl.obolibrary.org/obo/BFO_0000056)  ==>  [RO\_0000056](http://purl.obolibrary.org/obo/RO_0000056)
   * has participant [BFO\_0000057](http://purl.obolibrary.org/obo/BFO_0000057)  ==>  [RO\_0000057](http://purl.obolibrary.org/obo/RO_0000057)
 
+## Core Relations and Classes in RO
+
+![core relations](https://raw.githubusercontent.com/oborel/obo-relations/master/docs/ROCore_Continuants.jpg)
+
 ## Availability ##
 
 The current home of these relations is in:
